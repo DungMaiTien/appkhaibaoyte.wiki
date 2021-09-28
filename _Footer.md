@@ -1,0 +1,1 @@
+![](https://binhdanhospital.vn/wp-content/uploads/2020/03/covid-19-con-co-kha-nang-dot-bien.jpg)
